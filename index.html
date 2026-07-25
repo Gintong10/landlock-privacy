@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landlock Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the Landlock iOS app." />
+  <style>
+    :root {
+      --bg: #f6f3ee;
+      --ink: #1c1a17;
+      --muted: #5c574f;
+      --line: #d9d2c6;
+      --card: #fffdf9;
+      --accent: #2f6f5e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #e7efe9 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #efe6d8 0%, transparent 50%),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin: 0 0 0.75rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      font-weight: 600;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 2rem 0 0.6rem;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      font-weight: 650;
+    }
+
+    p, li { color: var(--ink); }
+    p { margin: 0 0 0.9rem; }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.2rem;
+    }
+
+    li { margin-bottom: 0.4rem; }
+
+    a { color: var(--accent); }
+
+    .note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.1rem;
+      margin: 1.25rem 0 0;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Landlock</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: July 25, 2026</p>
+    </header>
+
+    <p>
+      Landlock (“the App”) is a personal productivity app for iPhone that can
+      block distracting apps when you enter places you choose. This policy
+      explains what information the App uses and how it is handled.
+    </p>
+
+    <div class="note">
+      <strong>Short version:</strong> Landlock keeps your location, zones, and
+      Screen Time selections on your device. We do not run a Landlock account
+      system, do not operate our own analytics backend, and do not sell your
+      personal information.
+    </div>
+
+    <h2>Information the App uses</h2>
+    <ul>
+      <li>
+        <strong>Location.</strong> With your permission (including “Always”
+        access), the App uses your location on-device to detect when you enter
+        or leave zones you create, so app blocking can turn on and off in the
+        background.
+      </li>
+      <li>
+        <strong>Motion.</strong> With your permission, the App may use device
+        motion on-device to notice when you start moving near a small zone, so
+        it can confirm location without keeping GPS on while you sit still.
+      </li>
+      <li>
+        <strong>Screen Time selections.</strong> With your permission through
+        Apple’s Screen Time / Family Controls APIs, the App stores the apps,
+        categories, and websites you choose to block. These selections stay on
+        your device (including in an App Group shared with Landlock’s
+        extensions).
+      </li>
+      <li>
+        <strong>Zones and settings you create.</strong> Names, emojis, map
+        centers, radii, schedules, and related preferences are stored locally
+        on your device using Apple frameworks such as SwiftData and
+        UserDefaults / App Group storage.
+      </li>
+      <li>
+        <strong>Notifications.</strong> If you allow notifications, the App
+        may send local notifications (for example, when you enter or leave a
+        zone). These are delivered by iOS on your device.
+      </li>
+      <li>
+        <strong>Purchases.</strong> If you buy Landlock Plus, payment is
+        processed by Apple through StoreKit / the App Store. We do not receive
+        your full payment card details. Apple may provide the App with
+        purchase/entitlement status needed to unlock features.
+      </li>
+    </ul>
+
+    <h2>What we do not collect</h2>
+    <p>
+      Landlock does not require you to create an account with us. The App does
+      not upload your location history, zone list, or Screen Time selections to
+      a Landlock server. We do not sell personal information, and we do not use
+      your data for third-party advertising.
+    </p>
+
+    <h2>How information is stored and shared</h2>
+    <ul>
+      <li>
+        <strong>On your device.</strong> Core app data used for geofencing and
+        blocking remains on your iPhone (and in Landlock’s App Group for its
+        system extensions).
+      </li>
+      <li>
+        <strong>Apple.</strong> Apple provides platform services the App relies
+        on, including location, Screen Time / Managed Settings, notifications,
+        and App Store purchases. Apple’s handling of that information is
+        governed by Apple’s own policies.
+      </li>
+      <li>
+        <strong>No Landlock backend.</strong> As of this policy’s date, there
+        is no Landlock cloud service that receives your zone or location data.
+      </li>
+    </ul>
+
+    <h2>Permissions you control</h2>
+    <p>
+      You can revoke Location, Motion, Screen Time / Family Controls, and
+      Notification permissions in iOS Settings at any time. Doing so may limit
+      or disable Landlock features that depend on those permissions. You can
+      also delete zones or delete the App to remove locally stored Landlock
+      data from your device.
+    </p>
+
+    <h2>Children</h2>
+    <p>
+      Landlock is not directed at children under 13, and we do not knowingly
+      collect personal information from children under 13.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. The “Last updated”
+      date at the top will change when we do. Continued use of the App after an
+      update means you acknowledge the revised policy.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this Privacy Policy or Landlock’s privacy practices?
+      Open an issue at
+      <a href="https://github.com/Gintong10/landlock-privacy/issues">github.com/Gintong10/landlock-privacy/issues</a>.
+    </p>
+
+    <footer>
+      © 2026 Landlock. This page is hosted on GitHub Pages.
+    </footer>
+  </main>
+</body>
+</html>
